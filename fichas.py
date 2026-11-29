@@ -15,7 +15,7 @@ BLOQUES = [
 FICHAS = [
 # ---------------------------------------------------------------- 1
 dict(
- slug="habilitacion-municipal", bloque="arrancar", icono="🏠",
+ slug="habilitacion-municipal", bloque="arrancar", icono="", #  aca va el icono si se quiere --------
  titulo="Habilitación municipal del local",
  resumen="El permiso del municipio para usar un lugar como elaboración, depósito o venta de alimentos. Suele ser el primer paso y lo piden los registros provinciales.",
  estado="rev",
@@ -161,7 +161,7 @@ dict(
 ),
 # ---------------------------------------------------------------- 4
 dict(
- slug="rne", bloque="registrar", icono="🏭",
+ slug="rne", bloque="registrar", icono="", #  aca va el icono si se quiere --------
  titulo="RNE: Registro Nacional de Establecimientos",
  resumen="El registro sanitario del lugar donde se elabora, fracciona o deposita el alimento. Es obligatorio antes de registrar cualquier producto (RNPA).",
  estado="rev",
