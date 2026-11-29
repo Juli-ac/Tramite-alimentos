@@ -65,14 +65,14 @@ dict(
 ),
 # ---------------------------------------------------------------- 2
 dict(
- slug="pupaa", bloque="arrancar", icono="🧺",
+ slug="pupaa", bloque="arrancar", icono="", #aca va el icono si se quiere
  titulo="PUPAA: Pequeñas Unidades Productivas de Alimentos Artesanales",
  resumen="Un registro provincial gratuito para elaboradores artesanales de pequeña escala. Es la puerta de entrada para formalizarse sin pasar por RNE + RNPA.",
  estado="rev",
  palabras="pupaa artesanal pequeña escala emprendedor casa gratuito registro provincial",
  quien=[
   "Elaboradores artesanales de pequeña escala que quieren formalizar su producción. ✅",
-  "⚠️ Confirmá con DIPA si tu producto y tu forma de venta entran en el régimen (alcance de comercialización y tipos de producto).",
+  "Confirmá con DIPA si tu producto y tu forma de venta entran en el régimen (alcance de comercialización y tipos de producto).",
  ],
  ante=[
   ("Organismo", "Dirección de Industrias y Productos Alimenticios (DIPA), Ministerio de Desarrollo Agrario de PBA. ✅"),
