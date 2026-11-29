@@ -2,7 +2,7 @@
 # Contenido de las fichas. Editar acá y volver a correr build.py
 # estado: "ok" (verificada) o "rev" (en revisión: hay datos a confirmar)
 
-REVISION = "9/11/2026"
+REVISION = "Noviembre 2026"
 MARVIA = "https://juli-ac.github.io/Asesoria-alimentaria/#diagnostico"
 
 BLOQUES = [
